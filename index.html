@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ULTIMATE FIGHT 2D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game" id="game">
+
+    <header class="header">
+      <div class="logo">ULTIMATE <span>FIGHT</span></div>
+      <div class="header-center">2D MMA CHAMPIONSHIP</div>
+      <button id="fullscreenBtn">⛶ FULLSCREEN</button>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p>WORLD FIGHTING CHAMPIONSHIP</p>
+        <h1>FIGHT NIGHT</h1>
+      </section>
+
+      <section class="setup">
+        <div class="field">
+          <label>🔴 YOUR FIGHTER</label>
+          <select id="playerSelect">
+            <option value="tiger">RED TIGER</option>
+            <option value="wolf">BLUE WOLF</option>
+            <option value="shadow">SHADOW</option>
+            <option value="dragon">DRAGON</option>
+            <option value="champion">CHAMPION</option>
+            <option value="phantom">PHANTOM</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>🔵 YOUR OPPONENT</label>
+          <select id="enemySelect">
+            <option value="wolf">BLUE WOLF</option>
+            <option value="tiger">RED TIGER</option>
+            <option value="shadow">SHADOW</option>
+            <option value="dragon">DRAGON</option>
+            <option value="champion">CHAMPION</option>
+            <option value="phantom">PHANTOM</option>
+          </select>
+        </div>
+
+        <div class="field difficulty-field">
+          <label>⚡ DIFFICULTY</label>
+          <select id="difficulty">
+            <option value="easy">EASY</option>
+            <option value="medium">MEDIUM</option>
+            <option value="hard">HARD</option>
+            <option value="hardcore">HARDCORE</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="scoreboard">
+        <div class="fighter-info">
+          <strong id="playerName">RED TIGER</strong>
+          <div class="health">
+            <div id="playerBar"></div>
+          </div>
+          <small id="playerHP">100 HP</small>
+        </div>
+
+        <div class="round">
+          <span>ROUND</span>
+          <b>01</b>
+          <strong id="timer">99</strong>
+        </div>
+
+        <div class="fighter-info enemy-info">
+          <strong id="enemyName">BLUE WOLF</strong>
+          <div class="health">
+            <div id="enemyBar"></div>
+          </div>
+          <small id="enemyHP">100 HP</small>
+        </div>
+      </section>
+
+      <section class="arena">
+        <canvas id="canvas" width="1000" height="520"></canvas>
+
+        <div class="overlay" id="overlay">
+          <div class="overlay-card">
+            <p id="overlayTag">WELCOME TO THE ARENA</p>
+            <h2 id="overlayTitle">READY TO FIGHT?</h2>
+            <div id="overlayMessage">Jangchini va qiyinlik darajasini tanlang!</div>
+            <button id="startBtn">START FIGHT</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="game-buttons">
+        <div class="difficulty-status">
+          QIYINLIK: <strong id="difficultyText">EASY</strong>
+        </div>
+        <button id="pauseBtn">Ⅱ PAUSE</button>
+        <button id="restartBtn">↻ RESTART</button>
+      </section>
+
+      <section class="controls">
+        <h3>JANG BOSHQARUVI</h3>
+        <div class="control-list">
+          <div><kbd>A</kbd><kbd>D</kbd> Harakatlanish</div>
+          <div><kbd>W</kbd> Sakrash</div>
+          <div><kbd>J</kbd> Oddiy zarba</div>
+          <div><kbd>K</kbd> Kuchli zarba</div>
+          <div><kbd>L</kbd> Maxsus zarba</div>
+          <div><kbd>SPACE</kbd> Himoyalanish</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>ULTIMATE FIGHT 2D — TRAIN HARD. FIGHT HARDER.</footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
